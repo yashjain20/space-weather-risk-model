@@ -4,8 +4,6 @@ Analysis of geomagnetic storms, solar flares, and infrastructure exposure during
 
 *Yash Jain*
 
-> The notebook has all outputs pre-rendered — you can read the full analysis on GitHub without running anything.
-
 ---
 
 ## Overview
