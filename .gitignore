@@ -1,0 +1,20 @@
+# Data cache (regenerated via API calls)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Environment
+.env
+.env.local
+*.key
+
+# macOS
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
